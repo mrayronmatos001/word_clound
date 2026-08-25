@@ -1,0 +1,9 @@
+streamlit
+requests
+beautifulsoup4
+wordcloud
+matplotlib
+nltk
+scrapy
+crochet
+pandas
